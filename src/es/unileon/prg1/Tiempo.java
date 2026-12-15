@@ -14,6 +14,10 @@ public class Tiempo {
         return this.horas * 60 + this.minutos;
     }
 
+    public int compareTo(Tiempo otro){
+        return this.enMinutos() - otro.enMinutos();
+    }
+
     @Override
     public String toString(){
         return this.horas + ":" + this.minutos;
